@@ -74,7 +74,7 @@
                      <bibl>
                         <supplied>zusammen mit <rs type="person" ref="#pmb10818">A. Bahr-Mildenburg</rs>:</supplied>
                         <space unit="chars" quantity="1"/>
-                        <rs type="work" ref="#pmb29889 #pmb29943">Bayreuth</rs>. Leipzig: <rs type="org" ref="#pmb29756">Ernst Rowohlt</rs>
+                        <rs type="work" ref="#pmb29943">Bayreuth</rs>. Leipzig: <rs type="org" ref="#pmb29756">Ernst Rowohlt</rs>
                         <space unit="chars" quantity="1"/>
                         <date>1912</date>
                      </bibl>.</cell>
@@ -350,7 +350,7 @@
                <row>
                   <cell>
                      <bibl>
-                        <rs type="work" ref="#pmb32216">Der Unmensch. Lustspiel in drei Aufzügen</rs>. Berlin: <rs type="org" ref="#pmb29750">Erich Reiss</rs>
+                        <rs type="work" ref="#pmb32216">Der Unmensch. Lustspiel in drei Aufzügen</rs>. Berlin: <rs type="org" ref="#pmb65371">Erich Reiss</rs>
                         <space unit="chars" quantity="1"/>
                         <date>1919</date>
                      </bibl>.</cell>
@@ -360,7 +360,7 @@
                <row>
                   <cell>
                      <bibl>
-                        <rs type="work" ref="#pmb32582 #pmb32584">Wenn es euch gefällt. Wiener Revue in drei Bildern und einem Vorspiel</rs>. Wien: <rs type="org" ref="#pmb29296">Carl Konegen</rs>
+                        <rs type="work" ref="#pmb32582">Wenn es euch gefällt. Wiener Revue in drei Bildern und einem Vorspiel</rs>. Wien: <rs type="org" ref="#pmb29296">Carl Konegen</rs>
                         <space unit="chars" quantity="1"/>
                         <date>1899</date>
                      </bibl>.</cell>

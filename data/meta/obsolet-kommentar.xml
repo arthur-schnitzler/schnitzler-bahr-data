@@ -334,7 +334,7 @@
                      H.</rs> und <rs type="person" ref="#pmb2453">Olga W.</rs>) <date>7/1
                      1919</date>
                </quote>« (<bibl>Typoskript, <publisher type="org">DLA</publisher>, A:Schnitzler, 85.1.97</bibl>),
-               vgl. auch <rs type="work" ref="#pmb31377">JiW</rs> 212 und 219.</p>
+               vgl. auch <rs type="work" ref="#pmb33838">JiW</rs> 212 und 219.</p>
          </note>
          <note xml:id="KL021-1" type="editorial" subtype="commentary">
             <p>Uraufführung von <rs type="work" ref="#pmb30127">Der Star</rs> am <date>12. 11.
@@ -442,10 +442,10 @@
                Ehemanns in der <rs type="work" ref="#pmb30619">Rahl</rs> (und, als Nebenfiguren, in
                   <rs type="work" ref="#pmb29927">Drut</rs>) als <rs type="person" ref="#pmb13166"
                   >Charlotte Wolter</rs> und ihr ebenso bereits verstorbener Ehemann <rs
-                  type="person" ref="#pmb28384">Karl de O’Sullivan</rs> identifizierbar. Im <anchor
+                  type="person" ref="#pmb22080">Karl de O’Sullivan</rs> identifizierbar. Im <anchor
                   type="label" xml:id="LKommKD534-1"/>Traumtagebuch formuliert <rs type="person"
                   ref="#pmb2121">Schnitzler</rs> die Stelle etwas verständlicher: »<quote>(Deutung:
-                  Der <rs type="person" subtype="implied" ref="#pmb28384">Mann</rs> der längst
+                  Der <rs type="person" subtype="implied" ref="#pmb22080">Mann</rs> der längst
                   verstorbenen <rs type="person" ref="#pmb13166">Wolter</rs>,
                      <supplied>ich</supplied> las vor kurzem <rs type="person" ref="#pmb10815"
                      >Bahr</rs>s ›<rs type="work" ref="#pmb30619">Rahl</rs>‹ und ›<rs type="work"
@@ -687,7 +687,7 @@
                   trafen wir uns nun jede Woche bei <rs type="person" ref="#pmb11036">Burckhard</rs>
                   in der <rs type="place" ref="#pmb397">Frankgasse</rs>; unter ihm wohnte damals <rs
                      type="person" ref="#pmb2121">Arthur Schnitzler</rs>, über ihm Dr. <rs
-                     type="person" ref="#pmb28798">Karel Kramař</rs>. Der Entwurf, von <rs
+                     type="person" ref="#pmb19681">Karel Kramař</rs>. Der Entwurf, von <rs
                      type="person" ref="#pmb11036">Burckhard</rs> verfaßt, mußte sich in den
                   Debatten allerhand Abänderungen gefallen lassen und das ›<rs type="work"
                      subtype="implied" ref="#pmb30239">Elaborat</rs>‹, wie man auf <rs type="place"
@@ -1797,7 +1797,7 @@
          <note xml:id="KL338-3" type="editorial" subtype="commentary">
             <seg type="lemma">»Götterdämmerung« war {\dots} wieder </seg>
             <p>Die <rs type="place" ref="#pmb15">Hofoper</rs> gab <rs type="person" ref="#pmb13024"
-                  >Wagner</rs>s <rs type="work" ref="#pmb29987">Götterdämmerung</rs> am <date>13.
+                  >Wagner</rs>s <rs type="work" ref="#pmb203322">Götterdämmerung</rs> am <date>13.
                   4.</date>, <rs type="work" ref="#pmb29897">Tristan und Isolde</rs> am <date>5. 5.
                   1913</date>, beide Male mit <rs type="person" ref="#pmb10818">Anna
                   Bahr-Mildenburg</rs>.</p>
@@ -2375,10 +2375,10 @@
          <note xml:id="KT011-3" type="editorial" subtype="commentary">
             <p>Das könnte <rs type="person" ref="#pmb10815">Bahrs</rs> Kenntnis des Arbeitstitels
                »Das arme Mädel« für die <rs type="work" ref="#pmb29917">Liebelei</rs> verraten, aber
-               auch eine Anspielung auf das Erfolgsstück <rs type="work" ref="#pmb32630 #pmb32632"
+               auch eine Anspielung auf das Erfolgsstück <rs type="work" ref="#pmb32630"
                   >Das arme Mädel</rs> (<date>1894</date>) von <rs type="person" ref="#pmb4191"
                   >Lindau</rs>/<rs type="person" ref="#pmb11999">Krenn</rs> sein, vgl. dazu auch die
-               Erwähnung von deren <rs type="work" ref="#pmb31745 #pmb31747">Der Nazi</rs> im
+               Erwähnung von deren <rs type="work" ref="#pmb31745">Der Nazi</rs> im
                Folgenden.</p>
          </note>
          <note xml:id="KT011-4" type="editorial" subtype="commentary">
@@ -3589,12 +3589,12 @@
                des <rs type="place" ref="#pmb14">Burgtheaters</rs> der beiden.</p>
          </note>
          <note xml:id="KT009-6" type="editorial" subtype="commentary">
-            <p>Im <rs type="work" ref="#pmb32708 #pmb32710">Journal des Goncourt</rs>, <date>25. 2.
+            <p>Im <rs type="work" ref="#pmb30467 #pmb32710">Journal des Goncourt</rs>, <date>25. 2.
                   1867</date> (neuere Editionen datieren auf <date>22. 2.</date>): »<quote>mais cela
                   nous est amer de sentir que, pendant toute notre vie, rien ou presque rien ne nous
                   sera payé pour tout ce que nous avons apporté de neuf, d’humain,
                   d’artiste;</quote>« (<bibl>
-                  <rs type="work" ref="#pmb32708 #pmb32710">Journal des Goncourts. Mémoires de la
+                  <rs type="work" ref="#pmb30467 #pmb32710">Journal des Goncourts. Mémoires de la
                      vie littéraire.</rs> Troisième volume, <date>1866</date>–<date>1870</date>.
                   Paris: <publisher type="org">Charpentier</publisher>
                   <space unit="chars" quantity="1"/>
@@ -3692,7 +3692,7 @@
                   Erfolge des <rs type="place" ref="#pmb20">Deutschen Volkstheaters</rs> waren ›<rs
                      type="work" ref="#pmb30379">
                      <hi rend="antiqua">Madame Sans-Gêne</hi>
-                  </rs>‹ und ›<rs type="work" ref="#pmb32726 #pmb32730">Der Herr Senator</rs>‹, das
+                  </rs>‹ und ›<rs type="work" ref="#pmb32726">Der Herr Senator</rs>‹, das
                      <rs type="place" ref="#pmb77">Raimund-Theater</rs> hatte seinen Trumpf an <rs
                      type="person" ref="#pmb12899">Sudermann</rs>’s ›<rs type="work" ref="#pmb31329"
                      >Heimat</rs>‹. Daß das <rs type="place" ref="#pmb14">Burgtheater</rs> diese
@@ -5852,7 +5852,7 @@
                <bibl>
                   <rs type="person" ref="#pmb2121">Arthur Schnitzler</rs>: <rs type="work"
                      ref="#pmb30201">Doctor Graesler</rs>. Translated from the German by <rs
-                     type="person" ref="#pmb28927">Paul Bloomfield Zeisler</rs>. In: <rs type="org"
+                     type="person" ref="#pmb27446">Paul Bloomfield Zeisler</rs>. In: <rs type="org"
                      ref="#pmb29371">The Dial</rs>, Bd. 73, <date>September 1923</date>, S. 246–270,
                      <date>October</date>, S. 411–424, <date>November</date>, S. 509–524.</bibl>
                <space unit="chars" quantity="1"/>
@@ -5873,7 +5873,7 @@
          <note xml:id="KD345-2" type="editorial" subtype="commentary">
             <p>
                <bibl>
-                  <rs type="work" ref="#pmb31235">Arthur Schnitzler</rs>, S. 488–498</bibl>
+                  <rs type="work" ref="#pmb30837">Arthur Schnitzler</rs>, S. 488–498</bibl>
                (Vorabdruck).</p>
          </note>
          <note xml:id="KD345-3" type="editorial" subtype="commentary">
@@ -6086,8 +6086,8 @@
          </note>
          <note xml:id="KL658-6" type="editorial" subtype="commentary">
             <p>
-               <rs type="work" ref="#pmb32294">Der junge Medardus</rs> (<date>1923</date>), Regie
-                  <rs type="person" ref="#pmb28864">Michael Kertesz</rs>.</p>
+               <rs type="work" ref="#pmb623924">Der junge Medardus</rs> (<date>1923</date>), Regie
+                  <rs type="person" ref="#pmb19288">Michael Kertesz</rs>.</p>
          </note>
          <note xml:id="KL658-7" type="editorial" subtype="commentary">
             <p>Im 4. Akt. <bibl>
@@ -6681,8 +6681,8 @@
                      ref="#pmb31069">Vorwort</rs>. In: [<rs type="person" ref="#pmb10815">Hermann
                      Bahr</rs>, <rs type="person" ref="#pmb11036">Max Burckhard</rs>, <rs
                      type="person" ref="#pmb3280">Koloman Moser</rs>, <rs type="person"
-                     ref="#pmb27882">Friedrich Waerndorfer</rs>:] <rs type="work"
-                     ref="#pmb31043 #pmb31045 #pmb31049 #pmb31067">Gegen Klimt</rs>. Wien: <publisher
+                     ref="#pmb27386">Friedrich Waerndorfer</rs>:] <rs type="work"
+                     ref="#pmb31045">Gegen Klimt</rs>. Wien: <publisher
                      type="org">Eisenstein</publisher>
                   <space unit="chars" quantity="1"/>
                   <date>1903</date>, S. 9</bibl>.</p>
@@ -7437,7 +7437,7 @@
             <p>
                <bibl>
                   <rs type="person" ref="#pmb10815">Hermann Bahr</rs>: <rs type="work"
-                     ref="#pmb30883">Der muntere Seifensieder. Ein Schwank aus der deutschen
+                     ref="#pmb141279">Der muntere Seifensieder. Ein Schwank aus der deutschen
                      Mobilmachung</rs>. Berlin: <rs type="org" ref="#pmb29639">S. Fischer</rs>
                   <space unit="chars" quantity="1"/>
                   <date>1915</date>
@@ -7725,7 +7725,7 @@
                <bibl>
                   <rs type="person" ref="#pmb10815">Hermann Bahr</rs>: <rs type="work"
                      ref="#pmb29933">Das Konzert. Lustspiel in drei Akten</rs>. Berlin: <rs
-                     type="org" ref="#pmb29750">Erich Reiss</rs>
+                     type="org" ref="#pmb65371">Erich Reiss</rs>
                   <space unit="chars" quantity="1"/>
                   <date>1909</date>
                </bibl>.</p>
@@ -7735,7 +7735,7 @@
                <bibl>
                   <rs type="person" ref="#pmb10815">Hermann Bahr</rs>: <rs type="work"
                      ref="#pmb32216">Der Unmensch. Lustspiel in drei Aufzügen</rs>. Berlin: <rs
-                     type="org" ref="#pmb29750">Erich Reiss</rs>
+                     type="org" ref="#pmb65371">Erich Reiss</rs>
                   <space unit="chars" quantity="1"/>
                   <date>1919</date>
                </bibl>.</p>
@@ -7745,7 +7745,7 @@
                <bibl>
                   <rs type="person" ref="#pmb10815">Hermann Bahr</rs>: <rs type="work"
                      ref="#pmb31601">Ehelei. Lustspiel in drei Akten</rs>. Berlin: <rs type="org"
-                     ref="#pmb29750">Erich Reiss</rs>
+                     ref="#pmb65371">Erich Reiss</rs>
                   <space unit="chars" quantity="1"/>
                   <date>1920</date>
                </bibl>.</p>
@@ -7764,7 +7764,7 @@
             <p>
                <bibl>
                   <rs type="person" ref="#pmb10815">Hermann Bahr</rs>, <rs type="person"
-                     ref="#pmb13082">C. Karlweis</rs>: <rs type="work" ref="#pmb32582 #pmb32584"
+                     ref="#pmb13082">C. Karlweis</rs>: <rs type="work" ref="#pmb32582"
                      >Wenn es euch gefällt. Wiener Revue in drei Bildern und einem Vorspiel</rs>.
                   Wien: <rs type="org" ref="#pmb29296">Carl Konegen</rs>
                   <space unit="chars" quantity="1"/>
@@ -8098,7 +8098,7 @@
          </note>
          <note xml:id="KD362-2" type="editorial" subtype="commentary">
             <p>
-               <rs type="work" ref="#pmb30877 #pmb30879 #pmb32462">Josephs Legende</rs>, Handlung in
+               <rs type="work" ref="#pmb30877">Josephs Legende</rs>, Handlung in
                einem Aufzug (Uraufführung <date>14. 5. 1914</date>).</p>
          </note>
          <note xml:id="KD366-2" type="editorial" subtype="commentary">
@@ -8687,7 +8687,7 @@
          <note xml:id="KT010-5" type="editorial" subtype="commentary">
             <p>
                <rs type="person" ref="#pmb14328">Oskar Blumenthal</rs>/<rs type="person"
-                  ref="#pmb11845">Gustav Kadelburg</rs>: <rs type="work" ref="#pmb31741 #pmb31743"
+                  ref="#pmb11845">Gustav Kadelburg</rs>: <rs type="work" ref="#pmb31741"
                   >Das Mauerblümchen</rs>.</p>
          </note>
          <note xml:id="KT086-4" type="editorial" subtype="commentary">
@@ -8703,14 +8703,14 @@
          </note>
          <note xml:id="KT011-10" type="editorial" subtype="commentary">
             <p>
-               <rs type="work" ref="#pmb31745 #pmb31747">Der Nazi</rs> von <rs type="person"
+               <rs type="work" ref="#pmb31745">Der Nazi</rs> von <rs type="person"
                   ref="#pmb11999">Leopold Krenn</rs> und <rs type="person" ref="#pmb4191">Karl
                   Lindau</rs>.</p>
          </note>
          <note xml:id="KL386-4" type="editorial" subtype="commentary">
             <p>
                <rs type="person" ref="#pmb3994">Hermann von Schmid</rs> und <rs type="person"
-                  ref="#pmb3998">Hans Neuert</rs>: <rs type="work" ref="#pmb31541 #pmb31543">’s
+                  ref="#pmb3998">Hans Neuert</rs>: <rs type="work" ref="#pmb31541">’s
                   Lieserl vom Schliersee</rs>.</p>
          </note>
          <note xml:id="KL389-1" type="editorial" subtype="commentary">
@@ -8762,7 +8762,7 @@
          <note xml:id="KD367-2" type="editorial" subtype="commentary">
             <p>
                <rs type="person" ref="#pmb11740">Hugo von Hofmannsthal</rs> und <rs type="person"
-                  ref="#pmb12870">Richard Strauss</rs>: <rs type="work" ref="#pmb30907 #pmb30909"
+                  ref="#pmb12870">Richard Strauss</rs>: <rs type="work" ref="#pmb30907"
                   >Ariadne auf Naxos</rs>.</p>
          </note>
          <note xml:id="KD572-1" type="editorial" subtype="commentary">
@@ -8883,8 +8883,8 @@
             <p>
                <bibl>[<rs type="person" ref="#pmb11036">Max Burckhard</rs>, <rs type="person"
                      ref="#pmb10815">Hermann Bahr</rs>, <rs type="person" ref="#pmb3280">Koloman
-                     Moser</rs>, <rs type="person" ref="#pmb27882">Fritz Waerndorfer</rs>:] <rs
-                     type="work" ref="#pmb31067 #pmb31049 #pmb31045 #pmb31043">Gegen Klimt</rs>.
+                     Moser</rs>, <rs type="person" ref="#pmb27386">Fritz Waerndorfer</rs>:] <rs
+                     type="work" ref="#pmb31045">Gegen Klimt</rs>.
                   Wien: <publisher type="org">Eisenstein</publisher>
                   <space unit="chars" quantity="1"/>
                   <date>1903</date>, das gezeichnete Vorwort auf S. 3–6</bibl>. </p>
@@ -9559,7 +9559,7 @@
          <note xml:id="KD451-1" type="editorial" subtype="commentary">
             <seg type="lemma">Grossherzog</seg>
             <p>
-               <rs type="person" ref="#pmb3547">Ernst Ludwig von Hessen</rs>.</p>
+               <rs type="person" ref="#pmb15993">Ernst Ludwig von Hessen</rs>.</p>
          </note>
          <note xml:id="KD121-1" type="editorial" subtype="commentary">
             <p>Vermutlich der Vortrag im <rs type="org" ref="#pmb29634">Verein der
