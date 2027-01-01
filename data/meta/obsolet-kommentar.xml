@@ -723,7 +723,7 @@
                      <title type="m">Bw</title> Schnitzler/Brahm 34)</bibl>. Vgl. auch das Interview
                mit Schnitzler, in dem er nicht namentlich genannt wird: <bibl>
                   <rs type="person" ref="#pmb2570">Th. Thomas</rs> [= <rs type="person"
-                     ref="#pmb2570">Rudolph Lothar</rs>:] <rs type="work" ref="#pmb32900">Das Drama
+                     ref="#pmb2570">Rudolph Lothar</rs>:] <rs type="work" ref="#pmb32919">Das Drama
                      in Rosa</rs>. In: <rs type="org" ref="#pmb29351">Neue Freie Presse</rs>,
                   Nr. 13799, <date>25. 1. 1903</date>, S. 8–9, hier S. 8</bibl>, und <ptr
                   target="KT028-3"/>.</p>
@@ -2376,7 +2376,7 @@
             <p>Das könnte <rs type="person" ref="#pmb10815">Bahrs</rs> Kenntnis des Arbeitstitels
                »Das arme Mädel« für die <rs type="work" ref="#pmb29917">Liebelei</rs> verraten, aber
                auch eine Anspielung auf das Erfolgsstück <rs type="work" ref="#pmb32630"
-                  >Das arme Mädel</rs> (<date>1894</date>) von <rs type="person" ref="#pmb4191"
+                  >Das arme Mädel</rs> (<date>1894</date>) von <rs type="person" ref="#pmb20456"
                   >Lindau</rs>/<rs type="person" ref="#pmb11999">Krenn</rs> sein, vgl. dazu auch die
                Erwähnung von deren <rs type="work" ref="#pmb31745">Der Nazi</rs> im
                Folgenden.</p>
@@ -3564,7 +3564,7 @@
          <note xml:id="KT048-3" type="editorial" subtype="commentary">
             <p>
                <rs type="person" ref="#pmb12261">Robert Misch</rs>, <rs type="person"
-                  ref="#pmb12296">Gustav von Moser</rs>: <rs type="work" ref="#pmb32702 #pmb32704"
+                  ref="#pmb12296">Gustav von Moser</rs>: <rs type="work" ref="#pmb32702"
                   >Fräulein Frau</rs>, Premiere am <rs type="place" ref="#pmb14">Burgtheater</rs> am
                   <date>19. 5. 1892</date> und bis <date>1. 7. 1893</date> auf dem Spielplan.</p>
          </note>
@@ -3589,12 +3589,12 @@
                des <rs type="place" ref="#pmb14">Burgtheaters</rs> der beiden.</p>
          </note>
          <note xml:id="KT009-6" type="editorial" subtype="commentary">
-            <p>Im <rs type="work" ref="#pmb30467 #pmb32710">Journal des Goncourt</rs>, <date>25. 2.
+            <p>Im <rs type="work" ref="#pmb30467">Journal des Goncourt</rs>, <date>25. 2.
                   1867</date> (neuere Editionen datieren auf <date>22. 2.</date>): »<quote>mais cela
                   nous est amer de sentir que, pendant toute notre vie, rien ou presque rien ne nous
                   sera payé pour tout ce que nous avons apporté de neuf, d’humain,
                   d’artiste;</quote>« (<bibl>
-                  <rs type="work" ref="#pmb30467 #pmb32710">Journal des Goncourts. Mémoires de la
+                  <rs type="work" ref="#pmb30467">Journal des Goncourts. Mémoires de la
                      vie littéraire.</rs> Troisième volume, <date>1866</date>–<date>1870</date>.
                   Paris: <publisher type="org">Charpentier</publisher>
                   <space unit="chars" quantity="1"/>
@@ -3623,7 +3623,7 @@
          </note>
          <note xml:id="KT008-3" type="editorial" subtype="commentary">
             <p>Eigentlich die Nachtkritik für den <date>15.</date> über <rs type="work"
-                  ref="#pmb32718 #pmb32720">Die Arbeit hoch!</rs> von <rs type="person"
+                  ref="#pmb32720">Die Arbeit hoch!</rs> von <rs type="person"
                   ref="#pmb4989">Wilhelm Frerking</rs> und <rs type="person" ref="#pmb13462"
                   >Friedrich Antony</rs>: <date/>
                <bibl>
@@ -4818,7 +4818,7 @@
             <p>
                <bibl>
                   <rs type="person" ref="#pmb2167">Felix Salten</rs>: <rs type="work"
-                     ref="#pmb31287">Burgtheater »<rs type="work" ref="#pmb31717 #pmb31719"
+                     ref="#pmb31287">Burgtheater »<rs type="work" ref="#pmb31717"
                         >Husarenfieber</rs>.« Schwank in vier Akten von <rs type="person"
                         ref="#pmb11845">Gustav Kadelburg</rs> und <rs type="person" ref="#pmb2827"
                         >Richard Skowronnek</rs>. – Zum erstenmal: am <date>17. Januar 1907</date>
@@ -5778,7 +5778,7 @@
          </note>
          <note xml:id="KT030-27" type="editorial" subtype="commentary">
             <p>(frz.) das Rascheln von Frauenröcken. Popularisiert als Titel einer <rs type="work"
-                  subtype="implied" ref="#pmb31757 #pmb31759">Erfolgskomödie</rs> von <rs
+                  subtype="implied" ref="#pmb31757">Erfolgskomödie</rs> von <rs
                   type="person" ref="#pmb4197">Halévy</rs> und <rs type="person" ref="#pmb4197"
                   >Meilhac</rs>.</p>
          </note>
@@ -6250,7 +6250,7 @@
             <p>
                <bibl>Vgl. <rs type="person" ref="#pmb28930">Jacques-Victor Laprade</rs>, <rs
                      type="person" ref="#pmb28934">Jacques Reynaud</rs>: <rs type="work"
-                     ref="#pmb32794 #pmb32796">Enquête sur <rs type="person" ref="#pmb11435">André
+                     ref="#pmb32794">Enquête sur <rs type="person" ref="#pmb11435">André
                         Gide</rs>
                   </rs>. In: <rs type="org" ref="#pmb29759">Latinité</rs>, Jg. 3, Nr. 1,
                      <date>Januar 1931</date>, S. 35–132</bibl> (<rs type="person" ref="#pmb10815"
@@ -8704,7 +8704,7 @@
          <note xml:id="KT011-10" type="editorial" subtype="commentary">
             <p>
                <rs type="work" ref="#pmb31745">Der Nazi</rs> von <rs type="person"
-                  ref="#pmb11999">Leopold Krenn</rs> und <rs type="person" ref="#pmb4191">Karl
+                  ref="#pmb11999">Leopold Krenn</rs> und <rs type="person" ref="#pmb20456">Karl
                   Lindau</rs>.</p>
          </note>
          <note xml:id="KL386-4" type="editorial" subtype="commentary">
@@ -8812,7 +8812,7 @@
             <p>Von <rs type="person" ref="#pmb12327">Hans Müller</rs>.</p>
          </note>
          <note xml:id="KT089-9" type="editorial" subtype="commentary">
-            <p>Von <rs type="person" ref="#pmb4488">Ferenc Molnár</rs>.</p>
+            <p>Von <rs type="person" ref="#pmb21558">Ferenc Molnár</rs>.</p>
          </note>
          <note xml:id="KT089-10" type="editorial" subtype="commentary">
             <p>Von <rs type="person" ref="#pmb2412">Shakespeare</rs>.</p>
