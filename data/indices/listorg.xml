@@ -28142,7 +28142,7 @@
                   <desc type="entity_type">Theater</desc>
                   <desc type="entity_type_id">1012</desc>
                   <location type="located_in_place">
-                     <placeName ref="pmb43280">Jantsch-Theater</placeName>
+                     <placeName ref="pmb1209">Jantsch-Theater</placeName>
                      <geo>48,217566 16,3957</geo>
                      <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/43280/</note>
                      <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb43280.html</note>
