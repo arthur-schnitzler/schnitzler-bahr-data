@@ -15,12 +15,9 @@
                 <xsl:copy-of select="document($eintrag)" copy-namespaces="no"/>
             </xsl:when>
             <xsl:otherwise>
-                <xsl:element name="error">
-                    <xsl:attribute name="type">
-                        <xsl:text>place</xsl:text>
-                    </xsl:attribute>
-                    <xsl:value-of select="."/>
-                </xsl:element>
+                <!-- PMB nicht erreichbar oder Fehler: bestehenden Eintrag behalten -->
+                <xsl:message select="'WARNUNG: nicht abrufbar, alter Eintrag bleibt: ' || $eintrag"/>
+                <xsl:copy-of select="."/>
             </xsl:otherwise>
         </xsl:choose>
     </xsl:template>
@@ -34,12 +31,9 @@
                 <xsl:copy-of select="document($eintrag)" copy-namespaces="no"/>
             </xsl:when>
             <xsl:otherwise>
-                <xsl:element name="error">
-                    <xsl:attribute name="type">
-                        <xsl:text>org</xsl:text>
-                    </xsl:attribute>
-                    <xsl:value-of select="$nummer"/>
-                </xsl:element>
+                <!-- PMB nicht erreichbar oder Fehler: bestehenden Eintrag behalten -->
+                <xsl:message select="'WARNUNG: nicht abrufbar, alter Eintrag bleibt: ' || $eintrag"/>
+                <xsl:copy-of select="."/>
             </xsl:otherwise>
         </xsl:choose>
     </xsl:template>
@@ -53,12 +47,9 @@
                 <xsl:copy-of select="document($eintrag)" copy-namespaces="no"/>
             </xsl:when>
             <xsl:otherwise>
-                <xsl:element name="error">
-                    <xsl:attribute name="type">
-                        <xsl:text>bibl</xsl:text>
-                    </xsl:attribute>
-                    <xsl:value-of select="$nummer"/>
-                </xsl:element>
+                <!-- PMB nicht erreichbar oder Fehler: bestehenden Eintrag behalten -->
+                <xsl:message select="'WARNUNG: nicht abrufbar, alter Eintrag bleibt: ' || $eintrag"/>
+                <xsl:copy-of select="."/>
             </xsl:otherwise>
         </xsl:choose>
     </xsl:template>
@@ -75,12 +66,9 @@
                 <xsl:copy-of select="document($eintrag)" copy-namespaces="no"/>
             </xsl:when>
             <xsl:otherwise>
-                <xsl:element name="error">
-                    <xsl:attribute name="type">
-                        <xsl:text>person</xsl:text>
-                    </xsl:attribute>
-                    <xsl:value-of select="$nummer"/>
-                </xsl:element>
+                <!-- PMB nicht erreichbar oder Fehler: bestehenden Eintrag behalten -->
+                <xsl:message select="'WARNUNG: nicht abrufbar, alter Eintrag bleibt: ' || $eintrag"/>
+                <xsl:copy-of select="."/>
             </xsl:otherwise>
         </xsl:choose>
     </xsl:template>
